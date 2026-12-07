@@ -21,7 +21,7 @@ profile:
   school: Rutgers University, CS Senior (2027), Minor in Critical Intelligence Studies
   focus: software engineering, data engineering, cybersecurity
   current_stack: [Python, TypeScript, Java, C]
-  open_to: SWE / DATA ENGINEERING / CYBERSECURITY
+  open_to: software engineering / data engineering / cybersecurity
 ```
 ---
 
