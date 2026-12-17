@@ -13,7 +13,7 @@
 
 ## about me
 
-i'm a computer science student at **rutgers university** (class of 2027), minoring in critical intelligence studies, focused on software engineering, product, and data engineering. I like building tools that actually get used: planning apps, automated pipelines, and clean, practical systems
+i'm a computer science student at **rutgers university** (class of 2027), minoring in critical intelligence studies, focused on software engineering, product, and data engineering. i like building tools that actually get used: planning apps, automated pipelines, and clean, practical systems
 
 ```yaml
 profile:
