@@ -13,14 +13,14 @@
 
 ## About Me
 
-I'm a Computer Science senior at **Rutgers University** (Class of 2027), minoring in Critical Intelligence Studies, focused on software engineering, product, and data engineering. I like building tools that actually get used: planning apps, automated pipelines, and clean, practical systems.
+I'm a Computer Science student at **Rutgers University** (Class of 2027), minoring in Critical Intelligence Studies, focused on software engineering, product, and data engineering. I like building tools that actually get used: planning apps, automated pipelines, and clean, practical systems.
 
 ```yaml
 profile:
-  location: New York City
-  school: Rutgers University, CS Senior (2027), Minor in Critical Intelligence Studies
+  location: new york city
+  school: rutgers university, cs senior (2027), minor in critical intelligence itudies
   focus: software engineering, data engineering, cybersecurity
-  current_stack: [Python, TypeScript, Java, C]
+  current_stack: [python, typeScript, java, c]
   open_to: software engineering / data engineering / cybersecurity
 ```
 ---
