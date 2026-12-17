@@ -11,7 +11,7 @@
 
 ---
 
-## About Me
+## about me
 
 i'm a computer science student at **rutgers university** (class of 2027), minoring in critical intelligence studies, focused on software engineering, product, and data engineering. I like building tools that actually get used: planning apps, automated pipelines, and clean, practical systems
 
@@ -25,7 +25,7 @@ profile:
 ```
 ---
 
-## Telemetry
+## telemetry
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ameer-rah/ameer-rah/output/github-contribution-grid-snake-dark.svg" />
