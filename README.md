@@ -20,7 +20,7 @@ profile:
   location: new york city
   school: rutgers university, cs senior (2027), minor in critical intelligence itudies
   focus: software engineering, data engineering, cybersecurity
-  current_stack: [python, typeScript, java, c]
+  current_stack: [python, typescript, java, c]
   open_to: software engineering / data engineering / cybersecurity
 ```
 ---
